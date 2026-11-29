@@ -2,6 +2,17 @@
 
 <!-- markdownlint-disable MD024 -->
 
+## [3.0.0](https://github.com/Migz93/ha-govje_parking/compare/v2.2.2...v3.0.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* Home Assistant 2026.11.0 or newer is required to install this release.
+
+### Maintenance
+
+* sync updates from integration blueprint template ([#97](https://github.com/Migz93/ha-govje_parking/issues/97)) ([329f1f6](https://github.com/Migz93/ha-govje_parking/commit/329f1f6daab1e7f21728c6ca4b62c333ff70702b))
+
 ## [2.2.2](https://github.com/Migz93/ha-govje_parking/compare/v2.2.1...v2.2.2) (2026-08-22)
 
 
