@@ -41,8 +41,7 @@ log_date_format = "%Y-%m-%d %H:%M:%S"
 asyncio_debug = true
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
-# Load Home Assistant first so its HTTPX alias is set before other pytest plugins import httpx.
-addopts = "-p pytest_homeassistant -ra -q --strict-markers"
+addopts = "-ra -q --strict-markers"
 markers = [
     "unit: Unit tests (fast, no external dependencies)",
     "integration: Integration tests (may use coordinator/time service)",
