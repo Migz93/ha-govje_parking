@@ -2,6 +2,13 @@
 
 <!-- markdownlint-disable MD024 -->
 
+## [3.0.1](https://github.com/Migz93/ha-govje_parking/compare/v3.0.0...v3.0.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **ci:** track toolchain updates in separate batches ([#106](https://github.com/Migz93/ha-govje_parking/issues/106)) ([2d15cbb](https://github.com/Migz93/ha-govje_parking/commit/2d15cbb37996faf91b360a2cd2705031616e8c16))
+
 ## [3.0.0](https://github.com/Migz93/ha-govje_parking/compare/v2.2.2...v3.0.0) (2026-11-29)
 
 
