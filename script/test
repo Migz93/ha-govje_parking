@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # script/test: Run project tests
 #
@@ -75,10 +75,6 @@ echo ""
 TEST_PATHS="tests"
 if [[ -d script/tests ]]; then
     TEST_PATHS+=" script/tests"
-fi
-# Load the new Home Assistant plugin before other plugins can import httpx.
-if [[ -n $(ha_test_pin_version) ]]; then
-    PYTEST_ARGS=(-p pytest_homeassistant "${PYTEST_ARGS[@]}")
 fi
 pytest --override-ini "testpaths=$TEST_PATHS" "${COVERAGE_ARGS[@]}" "${PYTEST_ARGS[@]}"
 
