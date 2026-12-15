@@ -164,7 +164,8 @@ validate each repo, and review material local differences. Record exact
 base/head and coverage per repo in private task records.
 
 CodeRabbit covers integration code under `custom_components/`. Use Codex
-for tooling-only changes and report the excluded scope.
+for tooling-only changes and report the excluded scope. For shared work,
+run any additional repository-specific CLI reviews one repo at a time.
 Offer the optional CodeRabbit CLI review after independent clearance and run
 it only with owner authorization. Use the workspace CLI budget of up to four
 authorized calls per changeset, with the third and fourth reserved for
