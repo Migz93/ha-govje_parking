@@ -1,0 +1,2 @@
+# Synthetic redaction fixture in one historical commit.
+493e8d9cf4223c0ff5bc4ebd51d329d0993d40c8:script/tests/test_ha_cli_token.py:generic-credential-uri:67
